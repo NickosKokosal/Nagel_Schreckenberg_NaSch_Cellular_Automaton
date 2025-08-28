@@ -1,0 +1,11 @@
+# Αγνόησε τα πάντα
+*
+
+# Κράτα μόνο αυτά:
+!README.md
+!Nach_CA_Model_Coursework_Solution.ipynb
+!nach_ca_model_coursework_solution.py
+!CONCLUSION_&_EXPLANATION.docx
+
+# Κράτα και το ίδιο το .gitignore
+!.gitignore
